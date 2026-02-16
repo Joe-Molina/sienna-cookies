@@ -1,0 +1,37 @@
+[
+    {
+        "nombre": "Eclipse de Nata",
+        "precio": 1.5,
+        "descripcion": "Una base suave y cremosa de nata que se funde con la intensidad del chocolate oscuro al 70%",
+        "tipo": "individual",
+        "img": "https://images.unsplash.com/photo-1499636136210-6560b0df5fd2?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "nombre": "Perla Blanca",
+        "precio": 1.5,
+        "descripcion": "Nuestra masa de nata artesanal, salpicada con gotas de chocolate blanco premium para un final sedoso.",
+        "tipo": "individual",
+        "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "nombre": "Oro Cítrico",
+        "precio": 1.7,
+        "descripcion": "Una explosión vibrante de frescura cítrica con un corazón fundente de arequipe. Coronada con destellos de colores para alegrar tu día.",
+        "tipo": "individual",
+        "img": "https://images.unsplash.com/photo-1597692493850-d039f37c7689?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "nombre": "Classic Velvet",
+        "precio": 1.7,
+        "descripcion": "El equilibrio perfecto entre el cacao intenso y el chocolate blanco sobre una masa de textura sedosa",
+        "tipo": "individual",
+        "img": "https://images.unsplash.com/photo-1618923850107-d1a234d7a73a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "nombre": "Pasión Carmesí",
+        "precio": 1.8,
+        "descripcion": "El equilibrio perfecto entre el cacao profundo y la suavidad del arequipe. Una joya roja con toques de chocolate blanco que cautiva la vista y el paladar.",
+        "tipo": "individual",
+        "img": "https://images.unsplash.com/photo-1621236304198-651a1d9326d3?auto=format&fit=crop&w=800&q=80"
+    }
+]
